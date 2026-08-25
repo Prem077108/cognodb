@@ -1,4 +1,5 @@
-const fallback = {
+cd "C:\Users\PREMKUMAR123\Downloads\Cognodb assignment\skill-job-graph"
+git push - u origin mainconst fallback = {
     profile: { name: 'Alex Morgan', role: 'Product-minded engineer', skills: ['React', 'Node.js', 'GraphQL'] },
     recommendations: [
         { title: 'Senior Full Stack Engineer', company: 'Northstar Labs', location: 'Remote', match: 94, skills: ['React', 'Node.js', 'GraphQL'] },
