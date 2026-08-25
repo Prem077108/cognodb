@@ -1,0 +1,17 @@
+{
+    "name": "skill-job-graph-server",
+    "private": true,
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "node --watch src/server.js",
+        "start": "node src/server.js",
+        "seed": "node seed/seed.js"
+    },
+    "dependencies": {
+        "cors": "latest",
+        "dotenv": "latest",
+        "express": "latest",
+        "neo4j-driver": "latest"
+    }
+}
